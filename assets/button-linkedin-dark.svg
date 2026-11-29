@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 42" width="136" height="42" role="img" aria-label="LinkedIn">
-<style>
-@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<rect x=".75" y=".75" width="134.5" height="40.5" rx="10" fill="#111927" stroke="#223047" stroke-width="1.5"/><g transform="translate(18,12)" fill="none" stroke="#6cb2f0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="1.5" width="15" height="15" rx="3"/><path d="M5.6,8 V13 M5.6,5.2 V5.3 M8.8,13 V8 M8.8,10.4 C8.8,7.4 12.6,7.4 12.6,10.4 V13"/></g><text x="46" y="26.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eef3fa">LinkedIn</text>
-</svg>

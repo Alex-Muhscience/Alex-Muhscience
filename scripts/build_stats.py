@@ -15,7 +15,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_assets import THEMES, backdrop, base_style, svg  # noqa: E402
+from build_assets import THEMES, base_style, panel, svg  # noqa: E402
 
 USER = os.environ.get("GITHUB_USER", "Alex-Muhscience")
 API = "https://api.github.com/graphql"
@@ -101,32 +101,32 @@ def collect():
 
 
 def card(t, theme, s):
-    w, h = 1200, 470
-    pad = 24
-    body = backdrop(t, w, h, "stats")
+    w, h = 1200, 440
+    pad = 28
+    body = panel(t, 0, 0, w, h, rx=12)
 
-    # Headline figures: four tiles across the top.
+    # Headline figures: four across the top, split by thin lines.
     tiles = [
         (f"{s['year']:,}", "contributions", "last 12 months"),
         (f"{s['all_time']:,}", "contributions", f"all time, since {s['since']}"),
         (f"{s['current']}", "day streak", "current"),
         (f"{s['longest']}", "day streak", "longest"),
     ]
-    tw = (w - pad * 2 - 16 * 3) / 4
+    tw = w / 4
     for i, (value, unit, note) in enumerate(tiles):
-        x = pad + i * (tw + 16)
+        x = i * tw + pad
+        if i:
+            body += f'<line x1="{i * tw:.1f}" x2="{i * tw:.1f}" y1="24" y2="104" stroke="{t["stroke"]}"/>'
         body += (
-            f'<rect x="{x:.1f}" y="{pad}" width="{tw:.1f}" height="112" rx="12" fill="{t["inset"]}" stroke="{t["stroke"]}"/>'
-            f'<rect x="{x + 22:.1f}" y="{pad}" width="36" height="3" rx="1.5" fill="{t["accent"]}"/>'
-            f'<text class="s t" x="{x + 22:.1f}" y="{pad + 62}" font-size="40" font-weight="700" letter-spacing="-1">{value}'
-            f'<tspan class="mu" dx="8" font-size="16" font-weight="500" letter-spacing="0">{unit}</tspan></text>'
-            f'<text class="m mu" x="{x + 22:.1f}" y="{pad + 90}" font-size="13" letter-spacing=".4">{escape(note.upper())}</text>'
+            f'<text class="s t" x="{x:.1f}" y="70" font-size="36" font-weight="600" letter-spacing="-.8">{value}'
+            f'<tspan class="mu" dx="8" font-size="15" font-weight="400" letter-spacing="0">{unit}</tspan></text>'
+            f'<text class="s fa" x="{x:.1f}" y="96" font-size="13.5">{escape(note.capitalize())}</text>'
         )
+    body += f'<line x1="0" x2="{w}" y1="128" y2="128" stroke="{t["stroke"]}"/>'
 
     # Weekly contributions over the last year: one series, one hue, bars anchored to the baseline.
-    cx, cy, cw, ch = pad, 168, 720, 278
+    cx, cy, cw, ch = 6, 132, 760, 290
     body += (
-        f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="12" fill="{t["inset"]}" stroke="{t["stroke"]}"/>'
         f'<text class="s t" x="{cx + 22}" y="{cy + 34}" font-size="17" font-weight="600">Contributions per week</text>'
         f'<text class="s mu" x="{cx + cw - 22}" y="{cy + 34}" font-size="14" text-anchor="end">'
         f'{s["active"]} active days · {s["prs"]} pull requests · {s["repos"]} public repos</text>'
@@ -164,9 +164,9 @@ def card(t, theme, s):
         last_month = d.month
 
     # Languages in public repositories: one segmented bar, gaps between segments, a labelled legend.
-    lx, lw = cx + cw + 16, w - pad - (cx + cw + 16)
+    lx, lw = cx + cw + 10, w - (cx + cw + 10) - 6
     body += (
-        f'<rect x="{lx}" y="{cy}" width="{lw}" height="{ch}" rx="12" fill="{t["inset"]}" stroke="{t["stroke"]}"/>'
+        f'<line x1="{lx}" x2="{lx}" y1="{cy}" y2="{h}" stroke="{t["stroke"]}"/>'
         f'<text class="s t" x="{lx + 22}" y="{cy + 34}" font-size="17" font-weight="600">Languages</text>'
         f'<text class="s mu" x="{lx + lw - 22}" y="{cy + 34}" font-size="14" text-anchor="end">public repositories</text>'
     )
@@ -195,8 +195,8 @@ def card(t, theme, s):
         )
 
     body += (
-        f'<text class="m mu" x="{w - pad}" y="{h - 8}" font-size="11" text-anchor="end" opacity=".8">'
-        f'updated {s["updated"]} · private work counted where GitHub allows</text>'
+        f'<text class="s fa" x="{lx + 22}" y="{h - 22}" font-size="12.5">'
+        f'Updated {s["updated"]}</text>'
     )
     langs = ", ".join(f"{n} {v / total * 100:.0f}%" for n, v, _ in rows)
     label = (
