@@ -1,22 +1,14 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img src="assets/hero-dark.svg" width="100%" alt="Alex Murimi Kamau. Full-stack engineer and technical owner of production platforms. I design, build and run the platforms businesses depend on, from the first requirements conversation to the Linux server and every release after it. Based in Nairobi, Kenya, UTC+3. Currently technical owner of four client platforms. Building BusinessOS, maintaining MuhOS. Open to remote full-stack and backend roles." /></picture>
 
-<a href="https://portfolio-alex-m-kamau.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-dark.svg" width="100%" alt="Alex Murimi Kamau — full-stack engineer and technical owner of production platforms"  />
-</picture>
-</a>
-
-<a href="https://portfolio-alex-m-kamau.vercel.app"><img src="assets/button-portfolio.svg" height="38" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/alex-m-kamau-20015b340"><img src="assets/button-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://flowcv.com/resume/t249m8own6"><img src="assets/button-resume.svg" height="38" alt="Résumé" /></a>&nbsp;&nbsp;<a href="mailto:alex.kamau.2558@gmail.com"><img src="assets/button-email.svg" height="38" alt="Email" /></a>&nbsp;&nbsp;<a href="https://wa.me/254746254055"><img src="assets/button-whatsapp.svg" height="38" alt="WhatsApp: +254 746 254 055" /></a>
-
-</div>
-
-<br/>
-
-I'm a full-stack engineer who designs, builds and **runs** the platforms businesses depend on, from the first requirements conversation to the Linux server and every release after it.
+**[Portfolio](https://portfolio-alex-m-kamau.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alex-m-kamau-20015b340) &nbsp;·&nbsp; [Résumé](https://flowcv.com/resume/t249m8own6) &nbsp;·&nbsp; [Email](mailto:alex.kamau.2558@gmail.com) &nbsp;·&nbsp; [WhatsApp](https://wa.me/254746254055)
 
 Today I'm the sole technical owner of four companies' platforms, and I build my own products and open-source software alongside. My bias is towards systems that are calm to operate: clear data models, payments that can't double-charge, security designed into the first schema, and performance measured before it's optimised.
+
+## GitHub activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-stats-light.svg" /><img src="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-stats-dark.svg" width="100%" alt="GitHub activity: contributions over the last 12 months and all time, current and longest streak, contributions per week, and languages across public repositories." /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake.svg" /><img src="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph" /></picture>
 
 ## Platforms I run for businesses
 
@@ -32,69 +24,31 @@ Today I'm the sole technical owner of four companies' platforms, and I build my 
 
 <sub>Also built: <a href="https://muhscience-tech-labs-website.vercel.app"><b>Muhscience Tech Labs</b></a>, a Next.js company site, and <a href="https://github.com/Alex-Muhscience/Pass-KeyGen"><b>KeyGen</b></a>, a Flutter password manager. Every project has a full case study on my <a href="https://portfolio-alex-m-kamau.vercel.app/work">portfolio</a>.</sub>
 
+## Experience
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg" /><img src="assets/journey-dark.svg" width="100%" alt="Aug 2025 to now: Full-Stack Developer and Technical Owner at EuroAfrique Corporate Skills, Chania Publishers, AfriAsia Career Development Center and Chania Finance Consultancy. May to Aug 2025: Freelance Web Development Tutor. Aug 2024 to Feb 2025: Network Technician at Gicatech Enterprise Solutions. May to Aug 2024: Software Development Intern at Secunets Technologies. 2021 to 2025: BSc Computer Science, Second Class Honours (Upper), Kisii University." /></picture>
+
+## Stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" /><img src="assets/stack-dark.svg" width="100%" alt="Stack. The tools I reach for, by layer." /></picture>
+
 ## How I work
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/principles-light.svg" />
-  <img src="assets/principles-dark.svg" width="100%" alt="How I work: requirements first; modular monolith first; scale in measured steps (edge and Redis caching, indexes, queues, stateless app servers, scaling out where load tests point); every change through CI/CD (lint, static analysis, dependency audits, unit, E2E and load tests gate each deploy); contain failure; money paths are idempotent; security is architecture; measure, then optimise; built to be operated." />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/principles-light.svg" /><img src="assets/principles-dark.svg" width="100%" alt="How I work. The rules my platforms are built on." /></picture>
 
 <details>
-<summary><b>The shape most of my platforms share</b></summary>
+<summary>The shape most of my platforms share</summary>
 
 <br/>
 
 A boring, fast request path, with everything slow or failure-prone pushed behind it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg" />
-  <img src="assets/architecture-dark.svg" width="100%" alt="Request path: client, Cloudflare, nginx, the application and the database. Behind the request: Redis, queue workers, generated documents, signed webhooks and verified payment callbacks. On every layer: security, delivery and operations." />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg" /><img src="assets/architecture-dark.svg" width="100%" alt="Request path: client, Cloudflare, nginx, the application and the database. Behind the request: Redis, queue workers, generated documents, signed webhooks and verified payment callbacks. On every layer: security, delivery and operations." /></picture>
 
 </details>
 
-## Stack
+## Contact
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img src="assets/stack-dark.svg" width="100%" alt="Stack by layer. Frontend: React, Next.js, TypeScript, Tailwind CSS, Livewire, Alpine.js. Backend: Laravel, PHP, Node.js, Python, Django, FastAPI, Flask. Data: PostgreSQL, MySQL, MongoDB, Redis, SQLite, Algolia. Infrastructure: Linux, Docker, nginx, Cloudflare, Vercel, GitHub Actions. Security: JWT, RBAC, TOTP MFA, row-level security, audit trails. Payments and testing: Paystack, M-Pesa, PHPUnit, Playwright, k6. Systems: Qt 6 / QML, Hyprland, Fedora RPM, systemd." />
-</picture>
+Open to full-stack and backend engineering roles, technical partnerships and product work where reliability matters. Email [alex.kamau.2558@gmail.com](mailto:alex.kamau.2558@gmail.com) or message me on [WhatsApp](https://wa.me/254746254055) at +254 746 254 055.
 
-## Journey
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg" />
-  <img src="assets/journey-dark.svg" width="100%" alt="Aug 2025 to now: Full-Stack Developer and Technical Owner at EuroAfrique Corporate Skills, Chania Publishers, AfriAsia Career Development Center and Chania Finance Consultancy. May to Aug 2025: Freelance Web Development Tutor. Aug 2024 to Feb 2025: Network Technician at Gicatech Enterprise Solutions. May to Aug 2024: Software Development Intern at Secunets Technologies. 2021 to 2025: BSc Computer Science, Second Class Honours (Upper), Kisii University." />
-</picture>
-
-## Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph" />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="mailto:alex.kamau.2558@gmail.com">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-  <img src="assets/footer-dark.svg" width="100%" alt="Let's build something that lasts. Open to full-stack and backend engineering roles, technical partnerships and product work where reliability matters. alex.kamau.2558@gmail.com" />
-</picture>
-</a>
-
-<sub>Every graphic on this page is generated by <a href="scripts/build_assets.py"><code>scripts/build_assets.py</code></a>. Logos from <a href="https://simpleicons.org">Simple Icons</a>.</sub>
-
-</div>
+<sub>The graphics on this page are generated by [`scripts/build_assets.py`](scripts/build_assets.py); the activity card is rebuilt twice a day from live GitHub data by [`scripts/build_stats.py`](scripts/build_stats.py). Logos from [Simple Icons](https://simpleicons.org).</sub>
