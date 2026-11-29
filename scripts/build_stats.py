@@ -15,7 +15,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_assets import THEMES, base_style, svg  # noqa: E402
+from build_assets import THEMES, backdrop, base_style, svg  # noqa: E402
 
 USER = os.environ.get("GITHUB_USER", "Alex-Muhscience")
 API = "https://api.github.com/graphql"
@@ -103,7 +103,7 @@ def collect():
 def card(t, theme, s):
     w, h = 1200, 470
     pad = 24
-    body = f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="{t["panel"]}" stroke="{t["stroke"]}"/>'
+    body = backdrop(t, w, h, "stats")
 
     # Headline figures: four tiles across the top.
     tiles = [
