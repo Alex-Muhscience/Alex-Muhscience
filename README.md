@@ -10,6 +10,8 @@
 
 <a href="https://portfolio-alex-m-kamau.vercel.app"><img src="assets/button-portfolio.svg" height="38" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/alex-m-kamau-20015b340"><img src="assets/button-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://flowcv.com/resume/t249m8own6"><img src="assets/button-resume.svg" height="38" alt="Résumé" /></a>&nbsp;&nbsp;<a href="mailto:alex.kamau.2558@gmail.com"><img src="assets/button-email.svg" height="38" alt="Email" /></a>&nbsp;&nbsp;<a href="https://wa.me/254746254055"><img src="assets/button-whatsapp.svg" height="38" alt="WhatsApp: +254 746 254 055" /></a>
 
+<sub><a href="#github-activity">GitHub activity</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#featured-work">Featured work</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#experience">Experience</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#stack">Stack</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#how-i-work">How I work</a></sub>
+
 </div>
 
 <br/>
@@ -18,19 +20,57 @@ I'm a full-stack engineer who designs, builds and **runs** the platforms busines
 
 Today I'm the sole technical owner of four companies' platforms, and I build my own products and open-source software alongside. My bias is towards systems that are calm to operate: clear data models, payments that can't double-charge, security designed into the first schema, and performance measured before it's optimised.
 
-## Platforms I run for businesses
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-stats-light.svg" />
+  <img src="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-stats-dark.svg" width="100%" alt="GitHub activity: contributions over the last 12 months and all time, current and longest streak, contributions per week, and languages across public repositories." />
+</picture>
+
+<br/><br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph" />
+</picture>
+
+</div>
+
+## Featured work
+
+### Platforms I run for businesses
 
 <a href="https://www.euroafriquecorporateskills.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-euroafrique-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-euroafrique-light.svg" /><img src="assets/card-euroafrique-dark.svg" width="49%" alt="EuroAfrique Corporate Skills, in production: corporate training platform with M-Pesa and card payments, automated enrolment documents and releases through staging" /></picture></a>&nbsp;<a href="https://www.afriasiacareercenter.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-afriasia-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-afriasia-light.svg" /><img src="assets/card-afriasia-dark.svg" width="49%" alt="AfriAsia Career Development Center, in production: executive-training and booking platform with CI/CD through a staging site" /></picture></a>
 
 <a href="https://chaniapublishers.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chania-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-chania-light.svg" /><img src="assets/card-chania-dark.svg" width="49%" alt="Chania Publishers LMS, in production: learning management system" /></picture></a>&nbsp;<a href="https://chaniafinanceconsultancy.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chania-finance-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-chania-finance-light.svg" /><img src="assets/card-chania-finance-dark.svg" width="49%" alt="Chania Finance Consultancy, in production: finance-training and booking platform" /></picture></a>
 
-## Products and open source
+### Products and open source
 
 <a href="https://portfolio-alex-m-kamau.vercel.app/work/businessos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-businessos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-businessos-light.svg" /><img src="assets/card-businessos-dark.svg" width="49%" alt="BusinessOS, in development: multi-tenant operating system for SMEs with an offline point of sale, load-tested at 10,000 tenants" /></picture></a>&nbsp;<a href="https://portfolio-alex-m-kamau.vercel.app/work/unified-threat-detection-response"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-utdrs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-utdrs-light.svg" /><img src="assets/card-utdrs-dark.svg" width="49%" alt="UTDRS, live: threat detection and response with cases, connectors, SSO and SCIM, Mozilla Responsible Computing Top 5" /></picture></a>
 
 <a href="https://portfolio-alex-m-kamau.vercel.app/work/secure-file-sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-secure-file-sharing-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-secure-file-sharing-light.svg" /><img src="assets/card-secure-file-sharing-dark.svg" width="49%" alt="Secure File Sharing, in development: encrypted file sharing for teams" /></picture></a>&nbsp;<a href="https://github.com/Alex-Muhscience/MuhOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-muhos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-muhos-light.svg" /><img src="assets/card-muhos-dark.svg" width="49%" alt="MuhOS, released: open-source macOS-style desktop for Hyprland on Fedora, installed in one command" /></picture></a>
 
 <sub>Also built: <a href="https://muhscience-tech-labs-website.vercel.app"><b>Muhscience Tech Labs</b></a>, a Next.js company site, and <a href="https://github.com/Alex-Muhscience/Pass-KeyGen"><b>KeyGen</b></a>, a Flutter password manager. Every project has a full case study on my <a href="https://portfolio-alex-m-kamau.vercel.app/work">portfolio</a>.</sub>
+
+## Experience
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg" />
+  <img src="assets/journey-dark.svg" width="100%" alt="Aug 2025 to now: Full-Stack Developer and Technical Owner at EuroAfrique Corporate Skills, Chania Publishers, AfriAsia Career Development Center and Chania Finance Consultancy. May to Aug 2025: Freelance Web Development Tutor. Aug 2024 to Feb 2025: Network Technician at Gicatech Enterprise Solutions. May to Aug 2024: Software Development Intern at Secunets Technologies. 2021 to 2025: BSc Computer Science, Second Class Honours (Upper), Kisii University." />
+</picture>
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Stack by layer. Frontend: React, Next.js, TypeScript, Tailwind CSS, Livewire, Alpine.js. Backend: Laravel, PHP, Node.js, Python, Django, FastAPI, Flask. Data: PostgreSQL, MySQL, MongoDB, Redis, SQLite, Algolia. Infrastructure: Linux, Docker, nginx, Cloudflare, Vercel, GitHub Actions. Security: JWT, RBAC, TOTP MFA, row-level security, audit trails. Payments and testing: Paystack, M-Pesa, PHPUnit, Playwright, k6. Systems: Qt 6 / QML, Hyprland, Fedora RPM, systemd." />
+</picture>
 
 ## How I work
 
@@ -55,34 +95,6 @@ A boring, fast request path, with everything slow or failure-prone pushed behind
 
 </details>
 
-## Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img src="assets/stack-dark.svg" width="100%" alt="Stack by layer. Frontend: React, Next.js, TypeScript, Tailwind CSS, Livewire, Alpine.js. Backend: Laravel, PHP, Node.js, Python, Django, FastAPI, Flask. Data: PostgreSQL, MySQL, MongoDB, Redis, SQLite, Algolia. Infrastructure: Linux, Docker, nginx, Cloudflare, Vercel, GitHub Actions. Security: JWT, RBAC, TOTP MFA, row-level security, audit trails. Payments and testing: Paystack, M-Pesa, PHPUnit, Playwright, k6. Systems: Qt 6 / QML, Hyprland, Fedora RPM, systemd." />
-</picture>
-
-## Journey
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg" />
-  <img src="assets/journey-dark.svg" width="100%" alt="Aug 2025 to now: Full-Stack Developer and Technical Owner at EuroAfrique Corporate Skills, Chania Publishers, AfriAsia Career Development Center and Chania Finance Consultancy. May to Aug 2025: Freelance Web Development Tutor. Aug 2024 to Feb 2025: Network Technician at Gicatech Enterprise Solutions. May to Aug 2024: Software Development Intern at Secunets Technologies. 2021 to 2025: BSc Computer Science, Second Class Honours (Upper), Kisii University." />
-</picture>
-
-## Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Alex-Muhscience/Alex-Muhscience/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph" />
-</picture>
-
-</div>
-
 <br/>
 
 <div align="center">
@@ -95,6 +107,6 @@ A boring, fast request path, with everything slow or failure-prone pushed behind
 </picture>
 </a>
 
-<sub>Every graphic on this page is generated by <a href="scripts/build_assets.py"><code>scripts/build_assets.py</code></a>. Logos from <a href="https://simpleicons.org">Simple Icons</a>.</sub>
+<sub>Every graphic on this page is generated by <a href="scripts/build_assets.py"><code>scripts/build_assets.py</code></a>; the activity card is rebuilt twice a day from live GitHub data by <a href="scripts/build_stats.py"><code>scripts/build_stats.py</code></a>. Logos from <a href="https://simpleicons.org">Simple Icons</a>.</sub>
 
 </div>
